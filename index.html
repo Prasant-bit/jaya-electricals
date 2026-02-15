@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>जय इलेक्ट्रिकल्स एण्ड मर्मत केन्द्र</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f4f6f9;color:#333;}
+header{background:#111827;color:white;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;}
+.logo{display:flex;align-items:center;gap:10px;}
+.logo img{width:45px;}
+header h1{color:#facc15;font-size:22px;}
+nav a{color:white;text-decoration:none;margin-left:20px;font-weight:500;}
+
+.hero{background:linear-gradient(to right,#111827,#1f2937);color:white;text-align:center;padding:90px 20px;}
+.hero h2{font-size:32px;margin-bottom:15px;}
+.btn{padding:12px 25px;background:#facc15;color:black;text-decoration:none;font-weight:600;border-radius:5px;}
+
+.section{padding:70px 8%;text-align:center;}
+.section h2{margin-bottom:40px;font-size:28px;}
+
+.services,.products{display:flex;flex-wrap:wrap;justify-content:center;gap:25px;}
+
+.card{background:white;width:260px;padding:20px;border-radius:10px;box-shadow:0 6px 15px rgba(0,0,0,0.1);}
+.card h3{margin-bottom:10px;color:#111827;}
+
+.contact{background:#111827;color:white;}
+.contact p{margin:10px 0;}
+
+form{max-width:400px;margin:20px auto;text-align:left;}
+form input,form textarea{width:100%;padding:10px;margin:8px 0;border-radius:5px;border:1px solid #ccc;}
+form button{padding:10px;background:#facc15;border:none;border-radius:5px;font-weight:bold;width:100%;}
+
+footer{background:#0f172a;color:white;text-align:center;padding:15px;}
+
+/* WhatsApp Button */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:12px 15px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<img src="images/logo.png">
+<h1>जय इलेक्ट्रिकल्स</h1>
+</div>
+<nav>
+<a href="#">होम</a>
+<a href="#services">सेवा</a>
+<a href="#products">मूल्य सूची</a>
+<a href="#order">अर्डर</a>
+<a href="#contact">सम्पर्क</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>जय इलेक्ट्रिकल्स एण्ड मर्मत केन्द्र</h2>
+<p>घरायसी तथा व्यवसायिक सम्पूर्ण विद्युतीय सेवा उपलब्ध</p>
+</section>
+
+<section id="services" class="section">
+<h2>हाम्रा सेवाहरू</h2>
+<div class="services">
+<div class="card"><h3>घर वायरिङ</h3><p>सम्पूर्ण घर वायरिङ तथा जडान सेवा।</p></div>
+<div class="card"><h3>फ्यान/लाइट मर्मत</h3><p>फ्यान, लाइट, स्विच मर्मत सेवा।</p></div>
+<div class="card"><h3>LED TV मर्मत</h3><p> सबै प्रकारको TV मर्मत।</p></div>
+<div class="card"><h3>Welding Machine मर्मत</h3><p> Welding Machine मर्मत तथा विक्रि ।</p></div>
+<div class="card"><h3>इनभर्टर जडान</h3><p>इनभर्टर तथा ब्याट्री जडान।</p></div>
+</div>
+</section>
+
+<section id="products" class="section">
+<h2>उत्पादनहरू (Click गरेर अर्डर गर्नुहोस्)</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="images/bulb.jpeg" width="100%">
+<h3>LED Bulb</h3>
+<a href="https://wa.me/9779805910255?text=म LED Bulb अर्डर गर्न चाहन्छु" class="btn">अर्डर गर्नुहोस्</a>
+</div>
+
+<div class="card">
+<img src="images/switch.webp" width="100%">
+<h3>Switch</h3>
+<a href="https://wa.me/9779805910255?text=म Switch अर्डर गर्न चाहन्छु" class="btn">अर्डर गर्नुहोस्</a>
+</div>
+
+<div class="card">
+<img src="images/multiplug.jpeg" width="100%">
+<h3>Extension Board</h3>
+<a href="https://wa.me/9779805910255?text=म Extension Board अर्डर गर्न चाहन्छु" class="btn">अर्डर गर्नुहोस्</a>
+</div>
+
+</div>
+</section>
+
+
+<section id="order" class="section">
+<h2>अनलाइन अर्डर गर्नुहोस्</h2>
+<form onsubmit="alert('धन्यवाद! तपाईंको अर्डर प्राप्त भयो।'); return false;">
+<input type="text" placeholder="तपाईंको नाम" required>
+<input type="tel" placeholder="फोन नम्बर" required>
+<textarea placeholder="अर्डर विवरण लेख्नुहोस्" required></textarea>
+<a href="https://wa.me/9779805910255?text=म अर्डर गर्न चाहन्छु" 
+style="background:#25D366;color:white;padding:12px 20px;text-decoration:none;border-radius:5px;">
+WhatsApp Order गर्नुहोस्
+</a>
+
+</form>
+</section>
+
+<section id="contact" class="section contact">
+<h2>सम्पर्क विवरण</h2>
+<p>📞 फोन: +977-9805910255</p>
+<p>📍 स्थान: धनगढीमाई-१०,सिरहा, नेपाल</p>
+<p>⏰ समय: बिहान ७ बजे – साँझ ७ बजे</p>
+</section>
+
+<footer>
+<p>© 2026 जय इलेक्ट्रिकल्स एण्ड मर्मत केन्द्र</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a class="whatsapp" href="https://wa.me/9779805910255" target="_blank">💬</a>
+
+</body>
+</html>
